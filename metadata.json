@@ -1,0 +1,6 @@
+{
+  "name": "ScriptFlow",
+  "description": "Generador de guiones para videos listos para grabar, adaptados a cada red social, duración exacta y formato audiovisual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
